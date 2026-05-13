@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escudo Digital | Proteção contra golpes online</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-top">
+            <span>🔐 Portal de proteção contra golpes online</span>
+            <button class="offer-badge">Ver ferramentas</button>
+        </div>
+        
+        <div class="header-main">
+            <div class="logo">ESCUDO DIGITAL</div>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#tools">Ferramentas</a></li>
+                <li><a href="#tips">Dicas</a></li>
+                <li><a href="#scams">Golpes</a></li>
+                <li><a href="#about">Sobre</a></li>
+            </ul>
+            
+            <div class="header-actions">
+                <button class="btn-login">Entrar</button>
+                <button class="btn-renew">Usar agora</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>O portal brasileiro para detectar golpes e navegar com confiança</h1>
+                <p>Ferramentas e orientações claras para verificar links suspeitos, evitar fraudes e conhecer os golpes mais usados hoje.</p>
+                
+                <div class="hero-compatibility">
+                    <div class="compat-badge">Verificador de links</div>
+                    <div class="compat-badge">Alertas de golpes</div>
+                    <div class="compat-badge">Guia de prevenção</div>
+                    <div class="compat-badge">Modelos de denúncia</div>
+                </div>
+                
+                <div class="hero-ctas">
+                    <button class="btn-primary" onclick="document.getElementById('tools').scrollIntoView({behavior:'smooth'})">Ver ferramentas</button>
+                    <button class="btn-secondary" onclick="document.getElementById('tips').scrollIntoView({behavior:'smooth'})">Como evitar golpes</button>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="security-shield">🛡️</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="social-proof" id="trust">
+        <div class="proof-container">
+            <div class="proof-item">
+                <div class="rating">
+                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                    <span class="rating-text">4.9</span>
+                </div>
+                <div class="rating-text">Avaliado por usuários</div>
+                <div class="platform-text">Comunidade de proteção digital</div>
+            </div>
+            
+            <div class="proof-item">
+                <div class="proof-stat">2.000+</div>
+                <div class="proof-label">Links suspeitos analisados</div>
+            </div>
+            
+            <div class="proof-item">
+                <div class="proof-stat">Atualizado</div>
+                <div class="proof-label">Semanalmente com golpes ativos</div>
+            </div>
+            
+            <div class="proof-item">
+                <div class="proof-stat">+100</div>
+                <div class="proof-label">Guia de prevenção e modelos de denúncia</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section class="pricing" id="tools">
+        <div class="section-header">
+            <h2>Ferramentas do site</h2>
+            <p>Recursos rápidos e práticos para você usar diretamente no navegador.</p>
+        </div>
+        
+        <div class="pricing-cards">
+            <div class="plan-card">
+                <h3 class="plan-name">Verificador de links suspeitos</h3>
+                <div class="plan-features">
+                    <div class="feature">Detecta sinais comuns de phishing e URLs falsos</div>
+                    <div class="feature">Ajuda a identificar domínios estranhos</div>
+                    <div class="feature">Alerta se o link usar IP ou páginas imitadas</div>
+                </div>
+                <button class="plan-cta" onclick="document.getElementById('checker').scrollIntoView({behavior:'smooth'})">Testar link</button>
+            </div>
+
+            <div class="plan-card popular">
+                <div class="popular-badge">⭐ MAIS UTILIZADO</div>
+                <h3 class="plan-name">Golpes em alta</h3>
+                <div class="plan-features">
+                    <div class="feature">Listagem dos golpes mais usados no mercado</div>
+                    <div class="feature">Exemplos reais de fraudes por WhatsApp, email e redes sociais</div>
+                    <div class="feature">Sinais claros para você reconhecer a fraude</div>
+                </div>
+                <button class="plan-cta" onclick="document.getElementById('scams').scrollIntoView({behavior:'smooth'})">Ver golpes</button>
+            </div>
+
+            <div class="plan-card">
+                <h3 class="plan-name">Dicas práticas</h3>
+                <div class="plan-features">
+                    <div class="feature">Passo a passo para evitar golpes online</div>
+                    <div class="feature">Como validar pagamentos e ofertas</div>
+                    <div class="feature">Checklist para compras e cadastros seguros</div>
+                </div>
+                <button class="plan-cta" onclick="document.getElementById('tips').scrollIntoView({behavior:'smooth'})">Ler dicas</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Link Checker Section -->
+    <section class="awards" id="checker">
+        <div class="awards-content">
+            <h2>Verificador de links suspeitos</h2>
+            <p>Insira o link que você recebeu e veja se há sinais de fraude ou redirecionamento perigoso.</p>
+            <form id="link-checker-form" class="link-checker-form">
+                <input type="text" id="url-input" placeholder="Cole o link suspeito aqui" aria-label="Link suspeito">
+                <button type="submit" class="btn-primary">Verificar</button>
+            </form>
+            <div id="checker-result" class="checker-result"></div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section class="personas" id="tips">
+        <div class="section-header">
+            <h2>Dicas para evitar golpes online</h2>
+            <p>Aprenda as melhores práticas que você pode aplicar agora mesmo para navegar com mais segurança.</p>
+        </div>
+        
+        <div class="personas-grid">
+            <div class="persona-card">
+                <div class="persona-icon">🛡️</div>
+                <h3>Verifique antes de clicar</h3>
+                <p>Confirme o domínio, evite URLs encurtadas e não forneça dados sem checar o remetente.</p>
+            </div>
+            
+            <div class="persona-card">
+                <div class="persona-icon">📞</div>
+                <h3>Desconfie de pressa</h3>
+                <p>Golpes usam urgência. Pare, pense e confirme a informação com a fonte oficial.</p>
+            </div>
+            
+            <div class="persona-card">
+                <div class="persona-icon">💳</div>
+                <h3>Não pague por boleto ou transferências sem conferir</h3>
+                <p>Use canais oficiais, cheque o CNPJ e compare o valor antes de transferir.</p>
+            </div>
+            
+            <div class="persona-card">
+                <div class="persona-icon">🔍</div>
+                <h3>Leia avaliações e procure referências</h3>
+                <p>Pesquise o serviço, use sites oficiais e evite ofertas com pouco ou nenhum histórico.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scams Section -->
+    <section class="pricing" id="scams">
+        <div class="section-header">
+            <h2>Golpes que estão sendo usados atualmente</h2>
+            <p>Fique atento aos formatos mais comuns que circulam em aplicativos de mensagem, email e redes sociais.</p>
+        </div>
+        
+        <div class="pricing-cards">
+            <div class="plan-card">
+                <h3 class="plan-name">1. Boleto falso</h3>
+                <div class="plan-features">
+                    <div class="feature">Cobrança por mensagem com link para boleto alterado</div>
+                    <div class="feature">O golpista faz parecer que é empresa conhecida</div>
+                    <div class="feature">Cheque o beneficiário e desconfie de urgência</div>
+                </div>
+            </div>
+            
+            <div class="plan-card popular">
+                <div class="popular-badge">Alerta</div>
+                <h3 class="plan-name">2. Phishing por SMS ou WhatsApp</h3>
+                <div class="plan-features">
+                    <div class="feature">Mensagem solicita código ou confirmação de dados</div>
+                    <div class="feature">Links levam a página falsa de banco ou serviço</div>
+                    <div class="feature">Nunca forneça OTP ou dados pessoais sem checar</div>
+                </div>
+            </div>
+            
+            <div class="plan-card">
+                <h3 class="plan-name">3. Oferta de emprego falsa</h3>
+                <div class="plan-features">
+                    <div class="feature">Convite com promessa de ganho fácil e dados pessoais</div>
+                    <div class="feature">Solicitam pagamento antecipado ou depósito</div>
+                    <div class="feature">Verifique a empresa e não pague taxa de inscrição</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta" id="about">
+        <h2>Proteja-se com informação e ferramentas confiáveis</h2>
+        <p>Use nossas ferramentas sempre que receber algo estranho. Compartilhe este site com amigos e familiares.</p>
+        <button class="btn-primary" onclick="document.getElementById('checker').scrollIntoView({behavior:'smooth'})">Verificar link agora</button>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Portal</h4>
+                <ul>
+                    <li><a href="#tools">Ferramentas</a></li>
+                    <li><a href="#tips">Dicas</a></li>
+                    <li><a href="#scams">Golpes</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Recursos</h4>
+                <ul>
+                    <li><a href="#checker">Verificador de links</a></li>
+                    <li><a href="#trust">Confiança</a></li>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#tips">Prevenção</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacidade</a></li>
+                    <li><a href="#">Termos</a></li>
+                    <li><a href="#">Cookies</a></li>
+                    <li><a href="#">LGPD</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Suporte</h4>
+                <ul>
+                    <li><a href="#">Central de Ajuda</a></li>
+                    <li><a href="#">Contato</a></li>
+                    <li><a href="#">Denunciar golpe</a></li>
+                    <li><a href="#">Perguntas frequentes</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Escudo Digital. Todos os direitos reservados.<br>
+            João Pedro. Gustavo Henrike. Victor Dias. </p>
+        </div>
+    </footer>
+    <script src="scripts.js" defer></script>
+</body>
+</html>
